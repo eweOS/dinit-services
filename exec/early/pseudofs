@@ -28,3 +28,7 @@ fi
 if [ -d /sys/firmware/efi/efivars ]; then
   mount -o nosuid,noexec,nodev -t efivarfs efivarfs /sys/firmware/efi/efivars || :
 fi
+
+if [ -d /sys/fs/bpf ]; then
+  mount -n -o mode=700 -t bpf bpffs /sys/fs/bpf || :
+fi
