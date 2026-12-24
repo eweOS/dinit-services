@@ -4,4 +4,4 @@ start-timeout = 0
 depends-on:     early-pre.target
 depends-ms:     early-devices.target
 restart       = false
-options       = starts-on-console pass-cs-fd start-interruptible skippable
+options       = pass-cs-fd start-interruptible skippable
